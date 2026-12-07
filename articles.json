@@ -1,0 +1,70 @@
+[
+  {
+    "id": "smartphone-focus",
+    "title": "Small Smartphone Settings That Can Make Your Day More Productive",
+    "category": "Technology",
+    "date": "2026-12-01",
+    "readTime": "4 min read",
+    "excerpt": "A practical checklist of notification, focus and accessibility settings worth reviewing on your phone.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=80",
+    "body": [
+      "Your phone can be a useful tool without demanding your attention all day. Start by reviewing which apps are allowed to send notifications.",
+      "Create a focus mode for work or study, move distracting apps away from your home screen, and check whether your device offers a built-in screen-time summary.",
+      "Settings vary by device and operating-system version, so use the manufacturer's support pages for exact instructions. Change one setting at a time and keep the ones that genuinely help."
+    ],
+    "sourceName": "DailySmart Editorial",
+    "sourceUrl": "",
+    "disclosure": ""
+  },
+  {
+    "id": "fridge-food-storage",
+    "title": "A Simple Fridge Check That Can Help Reduce Food Waste",
+    "category": "Life Hacks",
+    "date": "2026-12-02",
+    "readTime": "3 min read",
+    "excerpt": "A five-minute routine for making food easier to find and using items before they are forgotten.",
+    "image": "",
+    "body": [
+      "Once or twice a week, move foods that should be used soon to a clearly visible shelf. Keep raw foods safely separated and follow storage guidance on product labels.",
+      "Make a short list of meals that use ingredients already in your fridge before buying more groceries.",
+      "This is a simple organisation habit, not a substitute for food-safety guidance. When in doubt about whether food is safe, follow official food-safety advice."
+    ],
+    "sourceName": "DailySmart Editorial",
+    "sourceUrl": "",
+    "disclosure": ""
+  },
+  {
+    "id": "travel-document-check",
+    "title": "The Pre-Trip Document Check That Takes Only a Few Minutes",
+    "category": "Travel",
+    "date": "2026-12-03",
+    "readTime": "4 min read",
+    "excerpt": "A practical reminder list for checking travel documents, bookings and emergency details before departure.",
+    "image": "",
+    "body": [
+      "Before leaving, check passport or ID validity, entry requirements for your destination, booking details and the name on each ticket.",
+      "Save offline copies of essential confirmations and keep emergency contact information somewhere accessible.",
+      "Entry rules can change and depend on nationality, destination and transit route. Always verify requirements with official government or airline sources."
+    ],
+    "sourceName": "DailySmart Editorial",
+    "sourceUrl": "",
+    "disclosure": ""
+  },
+  {
+    "id": "ai-workflow-basics",
+    "title": "Three Everyday Tasks You Can Test With an AI Assistant",
+    "category": "Technology",
+    "date": "2026-12-04",
+    "readTime": "5 min read",
+    "excerpt": "Try AI for drafting, organising notes and generating checklists\u2014while keeping a human in charge of the final result.",
+    "image": "",
+    "body": [
+      "An AI assistant can help turn rough notes into a clearer outline, draft a first version of a routine email, or convert a project description into a checklist.",
+      "Avoid entering confidential customer, financial or personal information unless you understand the tool's privacy terms and have permission to share it.",
+      "Check factual claims, calculations and important recommendations before using the output. AI can make confident mistakes."
+    ],
+    "sourceName": "DailySmart Editorial",
+    "sourceUrl": "",
+    "disclosure": ""
+  }
+]

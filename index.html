@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DailySmart shares practical life hacks, technology explainers, money-saving ideas, travel tips and fascinating facts.">
+  <meta name="theme-color" content="#172b4d">
+  <title>DailySmart — Smart Ideas. Better Living.</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="topline">SMART IDEAS. BETTER LIVING. EVERY DAY.</div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="DailySmart home">DailySmart<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="/">Home</a>
+      <a href="#latest">Latest</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR DAILY DOSE OF USEFUL</p>
+        <h1>Discover smarter ways to live every day.</h1>
+        <p class="hero-sub">Fresh ideas, practical life hacks and technology explained in a way that makes everyday life a little easier.</p>
+        <a class="button" href="#latest">Explore the latest <span>→</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract colourful editorial illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="hero-note"><span>✦</span><strong>Curious minds<br>start here.</strong><small>Ideas worth sharing</small></div>
+        <div class="hero-sticker">MAKE<br>IT SMART</div>
+      </div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORE</p><h2>Find your next good idea</h2></div></div>
+      <div class="category-grid">
+        <a class="category-card tech" href="#latest" data-filter="Technology"><span class="cat-icon">⌘</span><strong>Technology</strong><small>Apps, AI & useful tech</small></a>
+        <a class="category-card life" href="#latest" data-filter="Life Hacks"><span class="cat-icon">✳</span><strong>Life Hacks</strong><small>Make everyday easier</small></a>
+        <a class="category-card money" href="#latest" data-filter="Money"><span class="cat-icon">↗</span><strong>Money</strong><small>Smarter spending</small></a>
+        <a class="category-card travel" href="#latest" data-filter="Travel"><span class="cat-icon">✈</span><strong>Travel</strong><small>Tips for the journey</small></a>
+        <a class="category-card facts" href="#latest" data-filter="Interesting Facts"><span class="cat-icon">✦</span><strong>Interesting Facts</strong><small>Discover something new</small></a>
+        <a class="category-card productivity" href="#latest" data-filter="Productivity"><span class="cat-icon">◷</span><strong>Productivity</strong><small>Time, focus & habits</small></a>
+      </div>
+    </section>
+
+    <section class="latest-section" id="latest">
+      <div class="section-heading latest-heading">
+        <div><p class="eyebrow">FRESH FROM THE EDITORS</p><h2>Latest stories</h2></div>
+        <div class="filters" role="group" aria-label="Filter stories">
+          <button class="filter active" data-filter="All">All</button>
+          <button class="filter" data-filter="Technology">Tech</button>
+          <button class="filter" data-filter="Life Hacks">Life hacks</button>
+          <button class="filter" data-filter="Travel">Travel</button>
+        </div>
+      </div>
+      <div class="article-grid" id="article-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No stories in this category yet.</p>
+    </section>
+
+    <section class="newsletter" id="about">
+      <div><p class="eyebrow">A LITTLE SMARTER, EVERY WEEK</p><h2>Good ideas deserve a place in your inbox.</h2><p>Our newsletter is planned for a future release. No signup is collected on this demo.</p></div>
+      <span class="newsletter-mark">✉</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="/">DailySmart<span>.</span></a>
+    <p>Independent ideas for a smarter everyday.</p>
+    <div class="footer-links"><a href="/about.html">About</a><a href="/editorial-policy.html">Editorial policy</a><a href="/privacy.html">Privacy</a><a href="mailto:hello@example.com">Contact</a></div>
+    <small>© <span id="year"></span> DailySmart. All rights reserved.</small>
+  </footer>
+</body>
+</html>
